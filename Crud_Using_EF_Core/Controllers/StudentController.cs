@@ -22,7 +22,7 @@ namespace Crud_Using_EF_Core.Controllers
             _dbContext.StudentDetails.Add(student);
             _dbContext.SaveChanges();
 
-            return Ok(student);
+            return Ok();
         }
     }
 }
