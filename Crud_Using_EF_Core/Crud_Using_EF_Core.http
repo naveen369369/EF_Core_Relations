@@ -1,0 +1,6 @@
+@Crud_Using_EF_Core_HostAddress = http://localhost:5191
+
+GET {{Crud_Using_EF_Core_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
